@@ -1,1 +1,5 @@
-{"GROQ_API_KEY": "PASTE_YOUR_NEW_GROQ_KEY_HERE"}
+{"GROQ_API_KEY": "xxxxxxxx",
+  "MAIL_USER": "xxxxxx@cemk.ac.in",
+  "MAIL_APP_PASSWORD": "xxxxxxxxx",
+  "MAIL_SINCE": "01-Dec-2026"
+}
